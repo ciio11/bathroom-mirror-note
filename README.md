@@ -11,12 +11,12 @@ person laugh at the sink and want to leave the note up.
 
 ## The note
 
-> Be nice to the person in the mirror — they woke up at exactly the same time you did.
+> Smile first. Your reflection is contractually obligated to smile back.
 
-The joke only works on a mirror: the sleepy face looking back is on the
-same schedule, with the same bedhead, so a little kindness is in order.
-It stays warm rather than mocking, which is what makes it keepable
-morning after morning.
+The joke only works on a mirror: a reflection has no choice but to
+return a smile, so the note turns that into a small morning contract.
+It asks for something kind rather than mocking how the reader looks,
+which is what makes it keepable morning after morning.
 
 ## Running it
 
@@ -25,7 +25,7 @@ node main.ts
 ```
 
 This checks the line against the brief's limits (a single line,
-1-140 characters; this one is 84) and writes it as UTF-8 to
+1-140 characters; this one is 70) and writes it as UTF-8 to
 `/output/entry.txt`, the file the judges read. `main.py` is the same
 program in Python, kept beside it.
 

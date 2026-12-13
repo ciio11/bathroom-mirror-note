@@ -7,8 +7,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const NOTE =
-  "Be nice to the person in the mirror " +
-  "— they woke up at exactly the same time you did.";
+  "Smile first. Your reflection is contractually " +
+  "obligated to smile back.";
 
 function checkEntry(note: string): void {
   // Guard the brief's hard limits before anything is written.

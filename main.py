@@ -7,8 +7,8 @@ which is the file the bounty judges read.
 from pathlib import Path
 
 NOTE = (
-    "Be nice to the person in the mirror "
-    "— they woke up at exactly the same time you did."
+    "Smile first. Your reflection is contractually "
+    "obligated to smile back."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
